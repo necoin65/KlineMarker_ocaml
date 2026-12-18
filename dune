@@ -1,0 +1,4 @@
+(executable
+ (name main)
+ (libraries yojson cohttp-lwt-unix lwt lwt.unix uri)
+ (preprocess (pps lwt_ppx)))
